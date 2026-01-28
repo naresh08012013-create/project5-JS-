@@ -1,0 +1,20 @@
+<html>
+    <body>
+        <h2>Javascript Objects Data Structure and array</h2>
+        <script>
+            var student={
+                name: "John",
+                age:"11",
+                grade: "7",
+                hobbies: ["reading", "swimming", "cycling"],
+                fav_sport: "football"
+            };
+            var colour =["red", "blue", "green", "yellow"];
+            document.write("Student Name: " + student.name + "<br>"," student favorite sport: " + student["fav sport"] + "<br>");
+            document.write("<br>before popoing colours: " + colour.join("^"));
+            document.write("<br>My favorite color is : " + colour[3]);
+            colour.pop();
+           document.write("<br>After Poping the colors are : " + colour.join("*"));
+        </script>
+    </body>
+</html>
